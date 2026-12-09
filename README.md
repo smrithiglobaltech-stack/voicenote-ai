@@ -29,3 +29,8 @@ A multilingual speech-to-text web application built with **FastAPI**, **SQLAlche
    python -m venv venv
    venv\Scripts\activate
    pip install -r requirements.txt
+
+## API Endpoints
+- GET / : Serves the real-time transcription web interface
+- GET /health : Returns server health status
+- POST /transcribe : Processes audio input and returns Hindi-English transcription
