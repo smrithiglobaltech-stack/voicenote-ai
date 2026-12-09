@@ -374,3 +374,7 @@ app.mount(
 def home():
 
     return FileResponse("static/index.html")
+
+@app.get('/health')
+def health_check():
+    return {'status': 'healthy'}
